@@ -1,0 +1,31 @@
+.profile-container {
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+  }
+  
+  .dark {
+    background: #181818;
+    color: white;
+  }
+  
+  .profile-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f3f3f3;
+  }
+  
+  .profile-card img {
+    border-radius: 50%;
+  }
+  
+  .settings-section {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f3f3f3;
+    border-radius: 8px;
+  }
+  

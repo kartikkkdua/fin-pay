@@ -1,0 +1,25 @@
+.help-container {
+    padding: 20px;
+  }
+  
+  .faq-section {
+    margin-top: 15px;
+  }
+  
+  .faq-item {
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  
+  .live-chat {
+    background: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+     
+  

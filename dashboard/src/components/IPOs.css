@@ -1,0 +1,86 @@
+.ipo-container {
+    padding: 20px;
+  }
+  
+  .ipo-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .ipo-table th, .ipo-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+  }
+  
+  .status-open {
+    color: green;
+    font-weight: bold;
+  }
+  
+  .status-upcoming {
+    color: orange;
+    font-weight: bold;
+  }
+  
+  .apply-btn {
+    background-color: #ff5733;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .apply-btn:hover {
+    background-color: #e74c3c;
+  }
+  .ipo-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    font-family: "Arial", sans-serif;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.ipo-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #242425;
+    color: white;
+}
+
+.status-applied {
+    color: green;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: orange;
+}
+
+.apply-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.apply-btn:hover {
+    background-color: #218838;
+}
+ 
